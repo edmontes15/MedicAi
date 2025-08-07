@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">AppMedicaAI</string>
+    //Login
+    <string name="email">Correo</string>
+    <string name="password">Contraseña</string>
+    <string name="login">Iniciar sesion</string>
+    <string name="version_name">Versión: %s</string>
+    //Dialogs
+    <string name="permissionRequired">Permiso Requerido</string>
+    <string name="grantPermission">Conceder Permiso</string>
+    <string name="ok">OK</string>
+</resources>
